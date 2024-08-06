@@ -8,7 +8,6 @@
   <img src="https://i.imgur.com/lE9hrlV.png" height="auto" alt="Centered Image"/>
 </p>
 
-
 ## Overview
 
 The `starrail` package is a CLI (command-line interface) tool designed for managing and interacting with the game, Honkai: Star Rail, directly from your terminal. 
@@ -37,10 +36,10 @@ The `starrail` package is a CLI (command-line interface) tool designed for manag
    - Official Pages: Open the official HoyoVerse web pages easily from the CLI.
 
 <br/>
-Please view the Developer's Note on the recent project changes (0.0.3 to 1.0.0).
 
-<br/>
-<br/>
+
+
+
 
 > [!NOTE]  
 > **Installation Requirements**
@@ -48,3 +47,6 @@ Please view the Developer's Note on the recent project changes (0.0.3 to 1.0.0).
 >  - Python 3.6 or later
 >  - Official Honkai: Star Rail Installation
 
+<br/>
+
+Please review the CHANGELOG for the latest project updates and the [developer's note](https://github.com/ReZeroE/StarRail/wiki/99.-Developer's-Note) for more information regarding the project overhaul.
